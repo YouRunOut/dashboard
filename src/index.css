@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* @apply font-inter; */
+
+
+/* Add these styles to ensure proper rendering */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+.heading-h1 {
+  color: #FFF;
+  font-family: 'Inter', sans-serif;
+  font-size: 42px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 95%;
+  letter-spacing: -2.1px;
+}
+/* Fix for white text on white background issue */
+.text-white {
+  color: #ffffff;
+}
+
+/* Ensure backgrounds are applied correctly */
+.bg-sidebar-bg {
+  background-color: #111;
+}
+
+.bg-panel-bg {
+  background-color: #1E1E1E;
+}
+
+.bg-active-green {
+  background-color: #2DFF93;
+}
+
+/* Custom component styles */
+.default-block-style {
+  @apply flex flex-col rounded-[15px] p-[15px] bg-[#171717] border border-[#262626] text-white;
+}
+
+.default-block-style .secondary-text {
+  @apply text-[#FFFFFF4D];
+}
+
+.default-section-style {
+  @apply flex flex-col rounded-[10px] gap-[5px] p-[5px] border border-[#262626] bg-[#1E1E1E] text-white;
+}
+
+.default-section-style .secondary-text {
+  @apply text-[#FFFFFF4D];
+}
+
+.default-section-button-style {
+  @apply w-[261px] h-[40px] rounded-[8px] py-[8px] px-[10px] gap-[10px] text-white 
+  hover:bg-[#292929] active:bg-[#2DFF93] active:text-[#111111];
+}
+
+/* Card specific styles */
+.profit-card {
+  @apply bg-[#2DFF93] text-[#111111];
+}
+
+.profit-card .secondary-text {
+  @apply text-[#11111180];
+}
+
+.expenses-card {
+  @apply bg-[#67E6FF] text-[#111111];
+}
+
+.expenses-card .secondary-text {
+  @apply text-[#11111180];
+}
+
+.indicator-badge {
+  @apply bg-[#292929] rounded-[5px] px-2 py-1 text-sm flex items-center gap-1;
+}
+
+.indicator-positive {
+  @apply text-[#2DFF93];
+}
+
+.indicator-negative {
+  @apply text-[#ED5050];
+}
+
+/* Renamed sidebar item style */
+.sidebar-item {
+  @apply w-[261px] h-[40px] rounded-[8px] py-[8px] px-[10px] gap-[10px] text-white justify-start
+  hover:bg-[#292929] active:bg-[#2DFF93] active:text-[#111111];
+}
+
+/* Store button style updated */
+.store-add-button {
+  @apply w-[241px] h-[45px] rounded-[5px] gap-[10px] py-[15px] px-[10px] bg-[#2DFF93] text-[#111111] flex items-center justify-center;
+}
+
+/* Growth indicator style */
+.growth-indicator {
+  @apply flex items-center gap-1 h-[21px] w-auto min-w-[67px] rounded-[5px] px-[5px] py-[3px] bg-[#292929] text-[16px];
+}
+.dropdown-item {
+  @apply flex flex-row items-start px-0 pr-5 w-full h-[37px];
+}
+
+.dropdown-item input[type='checkbox'] {
+  @apply w-4 h-4;
+}
+/* Dropdown styles */
+.dropdown-base-style {
+  @apply rounded-[8px] bg-[#1E1E1E] border border-[#262626] text-white;
+}
+
+/* Custom scrollbar styles */
+* {
+  /* For Firefox */
+  scrollbar-width: thin;
+  scrollbar-color: #FFFFFF4D transparent;
+}
+
+/* For Webkit browsers (Chrome, Safari, Edge, Opera) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFFFFF4D;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+/* Hide scrollbar arrows - completely removed */
+::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  visibility: hidden;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Additional aggressive arrow removal for all browsers */
+::-webkit-scrollbar-button:horizontal:decrement,
+::-webkit-scrollbar-button:horizontal:increment,
+::-webkit-scrollbar-button:vertical:decrement, 
+::-webkit-scrollbar-button:vertical:increment,
+::-webkit-scrollbar-button:single-button:start:decrement,
+::-webkit-scrollbar-button:single-button:end:increment,
+::-webkit-scrollbar-button:start:decrement,
+::-webkit-scrollbar-button:end:increment {
+  display: none;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Custom scrollbar for dark areas - updated to match main scrollbar */
+.dark-scrollbar::-webkit-scrollbar-thumb {
+  background: #FFFFFF4D;
+}
+
+
+.list-item-double {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 4px 0;
+  width: fill;
+  height: 47px;
+  border-top: 1px solid #262626;
+  position: relative;
+}
+.list-item-title {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 110%;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+}
+.list-item-values {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.list-item-value1 {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 120%;
+  color: #ffffff;
+}
+
+.list-item-value2 {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 120%;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+  
+.list-item-single {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  width: fill;
+  height: 26px;
+  border-top: 1px solid #262626;
+  left: 20px;
+  top: 20px;
+}
+
+.list-item-single-left {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.list-item-single-value {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 110%;
+  letter-spacing: -0.03em;
+  color: #ffffff;
+  height: 18px;
+}
+
+
+.primary-button {
+  @apply flex flex-row justify-center items-center px-[10px] py-[15px] gap-[10px] 
+         w-full h-[45px] rounded-[5px] bg-[#2DFF93] text-[#111111] 
+         text-[14px] font-medium leading-[110%] tracking-[-0.03em];
+}
+.primary-button:hover {
+  @apply bg-white;
+}
+.primary-button:disabled {
+  @apply opacity-30 cursor-not-allowed;
+}

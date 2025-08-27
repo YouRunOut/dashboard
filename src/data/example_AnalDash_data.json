@@ -1,0 +1,55 @@
+{
+  "profit": {
+    "value1": "string",
+    "change1": "string",
+    "isPositive1": false
+  },
+  "expenses": {
+    "value1": "string",
+    "change1": "string",
+    "isPositive1": false
+  },
+  "ctr": {
+    "value1": "string",
+    "change1": "string",
+    "isPositive1": false,
+    "subtitle": "string"
+  },
+  "advertising": {
+    "value1": "string",
+    "change1": "string",
+    "isPositive1": false,
+    "change2?": "string",
+    "isPositive2?": false,
+    "subtitle?": "string"
+  },
+  "purchases": {
+    "value1": "string",
+    "value2": "string",
+    "change1": "string",
+    "isPositive1": false,
+    "change2?": "string",
+    "isPositive2?": false
+  },
+  "indicators": [{ "name": "string", "value1": "string", "value2?": "string" }],
+  
+  "chartData": {},
+  
+  "buyoutRate": {
+    "buyoutRate": {
+      "value": 90,
+      "unit": "%",
+      "color": "#2DFF93"
+    },
+    "returnRate": {
+      "value": 6,
+      "unit": "%",
+      "color": "#3B82F6"
+    },
+    "cancelRate": {
+      "value": 4,
+      "unit": "%",
+      "color": "#67E6FF"
+    }
+  }
+}
