@@ -1,8 +1,35 @@
-# React + Tailwind
+# Analytics Dashboard (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules. One top of the standard Vite setup, [tailwindcss](https://tailwindcss.com/) is installed and ready to be used in React components.
+Frontend-часть SaaS-сервиса аналитики для отображения метрик и данных онлайн-магазинов.
 
-Additional references:
+## О проекте
 
-- [Getting started with Vite](https://vitejs.dev/guide/)
-- [Tailwind documentation](https://tailwindcss.com/docs/installation)
+Клиентское приложение для визуализации аналитических данных:
+- дашборды с графиками и диаграммами
+- обновление данных в реальном времени
+- работа с большим количеством структурированных данных
+
+Проект реализован как standalone frontend.  
+В репозитории используются мок-данные и заглушки API для демонстрации логики и интерфейсов.
+
+## Стек
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Recharts / Plotly
+
+## Реализовано
+
+- компонентная архитектура
+- переиспользуемые UI-компоненты
+- обработка и отображение данных, полученных от API
+- обновление данных в режиме реального времени (эмуляция)
+- адаптивная вёрстка
+
+## Запуск проекта
+
+```bash
+npm install
+npm run dev
